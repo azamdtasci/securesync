@@ -1,0 +1,6 @@
+{
+  "name": "SecureSync",
+  "description": "A centralized hardware alert dashboard and device status management platform for DIY security devices and anti-theft bags using vibration sensors.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

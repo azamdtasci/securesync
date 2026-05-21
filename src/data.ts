@@ -1,0 +1,127 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+import { SecurityDevice, AlertLog } from "./types";
+
+export const INITIAL_DEVICES: SecurityDevice[] = [
+  {
+    id: "dev-01",
+    name: "Anti-Theft Backpack",
+    type: "backpack",
+    status: "ARMED",
+    battery: 89,
+    signal: "EXCELLENT",
+    sensitivity: 60,
+    lastActive: "Just now",
+    location: {
+      lat: 37.7749,
+      lng: -122.4194,
+      name: "Downtown Coffee House",
+    },
+    securityPin: "1234",
+    isSilentMode: false,
+    smsNotifications: true,
+  },
+  {
+    id: "dev-02",
+    name: "Commuter Bicycle",
+    type: "bicycle",
+    status: "DISARMED",
+    battery: 45,
+    signal: "GOOD",
+    sensitivity: 80,
+    lastActive: "15m ago",
+    location: {
+      lat: 37.7891,
+      lng: -122.4014,
+      name: "Campus Bike Rack B-3",
+    },
+    securityPin: "0000",
+    isSilentMode: false,
+    smsNotifications: true,
+  },
+  {
+    id: "dev-03",
+    name: "Main Travel Case",
+    type: "luggage",
+    status: "TRIGGERED",
+    battery: 92,
+    signal: "POOR",
+    sensitivity: 45,
+    lastActive: "2m ago",
+    location: {
+      lat: 37.7628,
+      lng: -122.4349,
+      name: "Union Terminal Transit Hub",
+    },
+    securityPin: "9988",
+    isSilentMode: false,
+    smsNotifications: true,
+  },
+  {
+    id: "dev-04",
+    name: "Home Lab Drawer",
+    type: "vault",
+    status: "ARMED",
+    battery: 100,
+    signal: "EXCELLENT",
+    sensitivity: 25,
+    lastActive: "1h ago",
+    location: {
+      lat: 37.7599,
+      lng: -122.4376,
+      name: "Workspace Lab Shelf 2",
+    },
+    securityPin: "4321",
+    isSilentMode: true,
+    smsNotifications: false,
+  },
+];
+
+export const INITIAL_ALERTS: AlertLog[] = [
+  {
+    id: "alert-001",
+    deviceId: "dev-03",
+    deviceName: "Main Travel Case",
+    timestamp: "2 minutes ago",
+    vibrationLevel: 88,
+    status: "CRITICAL",
+    message: "High-magnitude vibration detected on bag! Device movement triggered alarm.",
+    resolved: false,
+  },
+  {
+    id: "alert-002",
+    deviceId: "dev-01",
+    deviceName: "Anti-Theft Backpack",
+    timestamp: "1 hour ago",
+    vibrationLevel: 62,
+    status: "WARNING",
+    message: "Minor vibration spike recorded. Device stable but alert logs initialized.",
+    resolved: true,
+    resolvedAt: "58m ago",
+  },
+  {
+    id: "alert-003",
+    deviceId: "dev-02",
+    deviceName: "Commuter Bicycle",
+    timestamp: "3 hours ago",
+    vibrationLevel: 12,
+    status: "SYSTEM",
+    message: "Device transitioned to DISARMED state through visual control dashboard.",
+    resolved: true,
+    resolvedAt: "3 hours ago",
+  },
+  {
+    id: "alert-004",
+    deviceId: "dev-01",
+    deviceName: "Anti-Theft Backpack",
+    timestamp: "Yesterday",
+    vibrationLevel: 91,
+    status: "CRITICAL",
+    message: "Critical theft alert! Rapid velocity and continuous high vibration detected on sensory unit.",
+    resolved: true,
+    resolvedAt: "Yesterday",
+  },
+];
