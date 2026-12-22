@@ -49,7 +49,3 @@ The tables are defined in [database/schema.sql](database/schema.sql). The server
 ## Limitations
 
 This is a prototype. The demo login accepts any password, and the API does not verify which user is making a request. Add server-side authentication before deploying it publicly.
-
-## User guide
-
-See [docs/SecureSync-User-Guide.pdf](docs/SecureSync-User-Guide.pdf).
